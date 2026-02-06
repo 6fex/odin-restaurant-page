@@ -1,4 +1,5 @@
 import homeComponent from "./modules/home.js";
+import menuComponent from "./modules/menu.js";
 import aboutComponent from "./modules/about.js";
 
 const homeButton = document.getElementById("home");
@@ -15,12 +16,21 @@ function clearContentDiv() {
     contentDiv.removeChild(contentDiv.firstChild);
 };
 
+function appendContent(component) {
+    contentDiv.appendChild(component);
+};
+
 homeButton.addEventListener("click", (event) => {
     clearContentDiv();
-    contentDiv.appendChild(homeComponent());
+    appendContent(homeComponent());
+});
+
+menuButton.addEventListener("click", (event) => {
+    clearContentDiv();
+    appendContent(menuComponent());
 });
 
 aboutButton.addEventListener("click", (event) => {
     clearContentDiv();
-    contentDiv.appendChild(aboutComponent());
+    appendContent(aboutComponent());
 });
