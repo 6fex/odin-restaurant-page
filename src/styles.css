@@ -55,3 +55,32 @@ header button {
 .home-div *:nth-child(2) {
     font-size: 1.5rem;
 }
+
+.menu-div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+.menu-div .section-div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu-div .section-header {
+    font-size: 2rem;
+    font-style: italic;
+
+    margin-bottom: 10px;
+}
+
+.menu-div .item-name {
+    font-weight: bold;
+}
+
+.menu-div .item-description {
+    font-style: italic;
+    font-size: 0.75rem;
+}
