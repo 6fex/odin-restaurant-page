@@ -1,0 +1,25 @@
+{
+  "name": "odin-restaurant-page",
+  "version": "1.0.0",
+  "description": "The purpose of this project is to solidify my knowledge of using JavaScript to manipulate the DOM. And at the same time practice using Webpack bundler.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/6fex/odin-restaurant-page.git"
+  },
+  "keywords": [],
+  "author": "6fex",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/6fex/odin-restaurant-page/issues"
+  },
+  "homepage": "https://github.com/6fex/odin-restaurant-page#readme",
+  "devDependencies": {
+    "webpack": "^5.105.0",
+    "webpack-cli": "^6.0.1"
+  }
+}
