@@ -1,5 +1,6 @@
 export default function() {
     const contentDiv = document.createElement("div");
+    contentDiv.classList.add("home-div");
     
     const restName = document.createElement("h1");
     restName.innerText = "badDining";
