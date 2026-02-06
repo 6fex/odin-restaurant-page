@@ -1,5 +1,6 @@
 export default function() {
     const contentDiv = document.createElement("div");
+    contentDiv.classList.add("menu-div");
 
     const startersDiv = createSection("Starters");
     startersDiv.appendChild(createItem("Lukewarm Soup of the Day", "Served at a temperature that’s legally confusing."));
@@ -21,7 +22,9 @@ export default function() {
 
     function createSection(name) {
         const sectionDiv = document.createElement("div");
+        sectionDiv.classList.add("section-div");
         const sectionHeader = document.createElement("h3");
+        sectionHeader.classList.add("section-header");
         sectionHeader.textContent = name;
 
         sectionDiv.appendChild(sectionHeader);
@@ -31,9 +34,12 @@ export default function() {
 
     function createItem(name, description) {
         const itemDiv = document.createElement("div");
+        itemDiv.classList.add("item-div");
         const itemName = document.createElement("p");
+        itemName.classList.add("item-name");
         itemName.textContent = name;
         const itemDesc = document.createElement("p");
+        itemDesc.classList.add("item-description");
         itemDesc.textContent = description;
 
         itemDiv.appendChild(itemName);
