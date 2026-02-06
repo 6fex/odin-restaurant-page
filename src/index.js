@@ -11,7 +11,7 @@ const contactButton = document.getElementById("contact");
 const contentDiv = document.getElementById("content");
 
 window.addEventListener("load", (event) => {
-    contentDiv.appendChild(menuComponent());
+    contentDiv.appendChild(homeComponent());
 });
 
 function clearContentDiv() {

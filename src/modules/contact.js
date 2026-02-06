@@ -1,5 +1,6 @@
 export default function() {
     const contentDiv = document.createElement("div");
+    contentDiv.classList.add("contact-div");
 
     const emailSection = createSection("Email:");
     emailSection.appendChild(createPara("contact@bad.dining"));
@@ -18,7 +19,9 @@ export default function() {
 
     function createSection(name) {
         const sectionDiv = document.createElement("div");
+        sectionDiv.classList.add("section-div");
         const sectionHeader = document.createElement("h3");
+        sectionHeader.classList.add("section-header");
         sectionHeader.textContent = name;
         sectionDiv.appendChild(sectionHeader);
 

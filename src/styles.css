@@ -98,3 +98,21 @@ header button {
     font-size: 1.5rem;
     font-style: italic;
 }
+
+.contact-div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-div .section-div {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-div .section-header {
+    font-size: 1.5rem;
+    font-style: italic;
+
+    margin-bottom: 0.25rem;
+}
