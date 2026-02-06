@@ -1,6 +1,7 @@
 import homeComponent from "./modules/home.js";
 import menuComponent from "./modules/menu.js";
 import aboutComponent from "./modules/about.js";
+import contactComponent from "./modules/contact.js";
 
 const homeButton = document.getElementById("home");
 const menuButton = document.getElementById("menu");
@@ -33,4 +34,9 @@ menuButton.addEventListener("click", (event) => {
 aboutButton.addEventListener("click", (event) => {
     clearContentDiv();
     appendContent(aboutComponent());
+});
+
+contactButton.addEventListener("click", (event) => {
+    clearContentDiv();
+    appendContent(contactComponent());
 });
