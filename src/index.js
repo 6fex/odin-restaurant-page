@@ -1,3 +1,4 @@
+import "./styles.css";
 import homeComponent from "./modules/home.js";
 import menuComponent from "./modules/menu.js";
 import aboutComponent from "./modules/about.js";
