@@ -84,3 +84,17 @@ header button {
     font-style: italic;
     font-size: 0.75rem;
 }
+
+.about-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    max-width: 500px;
+    gap: 1.5rem;
+}
+
+.about-div *:first-child {
+    font-size: 1.5rem;
+    font-style: italic;
+}

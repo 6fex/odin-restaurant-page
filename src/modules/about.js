@@ -1,5 +1,6 @@
 export default function() {
     const contentDiv = document.createElement("div");
+    contentDiv.classList.add("about-div");
 
     const sectionHeader = document.createElement("h3");
     sectionHeader.innerText = "ABOUT US";
